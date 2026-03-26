@@ -84,6 +84,6 @@ src/
 
 ## Trade-offs
 
-- **Polling over WebSocket** — 5s polling makes backoff behavior visible and keeps the implementation focused
+- **Polling over WebSocket** — 4s polling makes backoff behavior visible and keeps the implementation focused
 - **No persistence** — acknowledged updates reset on refresh (front-end only constraint)
 - **Hour-granularity scheduler** — a production version would use a full calendar library with conflict detection
